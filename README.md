@@ -6,7 +6,7 @@
 -->
 
 <h1 align="center">Hi, I am Zeeshan Ahmad 👋</h1>
-<h3 align="center">AI/ML Engineer · Data Scientist · Builder of Voice & Agentic AI Systems</h3>
+<h3 align="center">AI/ML Engineer · Data Scientist · Builder of Voice & Agentic AI Sys</h3>
 
 <p align="center">
 I build production agentic AI and voice AI systems realtime voice agents, RAG pipelines,
