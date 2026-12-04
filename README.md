@@ -49,7 +49,7 @@ C++ games & Android apps  →  Web dev (Flask, React Native)  →  Data Science 
 ```
 
 Started with a bouncing-ball game and a chess engine in C++ during my first two semesters, moved into web
-development, then spent a year deep in data science — EDA, Kaggle notebooks, classical ML. Since 2025 I've
+development, then spent a year deep in data science EDA, Kaggle notebooks, classical ML. Since 2025 I've
 been building production agentic and voice AI systems: RAG chatbots, MCP servers, and multi-tenant voice
 agents used in real hospital and restaurant workflows. Every stage is still up here — I'd rather show the
 full arc than hide where I started.
