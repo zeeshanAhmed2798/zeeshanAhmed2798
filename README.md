@@ -114,7 +114,7 @@ shipped as a multi-page Streamlit app.
 
 ---
 
-## 💻 Tech Stack
+## 💻Tech Stack
 
 **AI/ML & Agentic AI**
 
