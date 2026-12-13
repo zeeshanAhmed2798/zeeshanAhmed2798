@@ -2,7 +2,7 @@
   Profile README for github.com/zeeshanAhmed2798
   Search for "TODO" before publishing a few items still need your confirmation
   (employer name, portfolio URL, a couple of demo links) and are lef 
-  placeholders rather than guessed.
+  placeholders rather guessed.
 -->
 
 <h1 align="center">Hi, I'm Zeeshan Ahmad</h1>
