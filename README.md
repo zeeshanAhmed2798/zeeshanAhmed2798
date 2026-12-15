@@ -27,7 +27,7 @@ and multi-tenant AI platforms on top of a data science foundation.
 
 ---
 
-## 💫 About Me
+## About Me
 
 - 🤖 **AI/ML Engineer** building production **agentic AI and voice AI systems**
 - 📊 **Data Scientist** Python, SQL, Power BI, and applied ML/DL
