@@ -1,7 +1,6 @@
 <!--
   Profile README for github.com/zeeshanAhmed2798
   Search for "TODO" before publishing a few items still need your confirmation
-  (employer name, portfolio URL)
 -->
 
 <h1 align="center">Hi, I am Zeeshan Ahmad</h1>
